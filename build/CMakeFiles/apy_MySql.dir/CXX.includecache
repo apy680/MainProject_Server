@@ -1,0 +1,30 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/apy/Documents/10.MainProject_Server/apy_MySql.cpp
+apy_MySql.h
+/home/apy/Documents/10.MainProject_Server/apy_MySql.h
+
+/home/apy/Documents/10.MainProject_Server/apy_MySql.h
+mysql_driver.h
+-
+mysql_connection.h
+-
+cppconn/driver.h
+-
+cppconn/statement.h
+-
+cppconn/prepared_statement.h
+-
+cppconn/resultset.h
+-
+iostream
+-
+iomanip
+-
+

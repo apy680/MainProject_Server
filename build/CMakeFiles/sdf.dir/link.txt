@@ -1,0 +1,1 @@
+/usr/bin/c++  -g   CMakeFiles/sdf.dir/apy_MySql.cpp.o  -o sdf 

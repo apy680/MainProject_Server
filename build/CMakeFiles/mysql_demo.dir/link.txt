@@ -1,0 +1,1 @@
+/usr/bin/c++  -g   CMakeFiles/mysql_demo.dir/mysql_demo.cpp.o  -o mysql_demo 

@@ -1,0 +1,17 @@
+[
+{
+  "directory": "/home/apy/Documents/99.MainProject_Server/build",
+  "command": "/usr/bin/c++   -I/usr/include/mysql  -g   -o CMakeFiles/main.dir/apy_MySql/apy_MySql.cpp.o -c /home/apy/Documents/99.MainProject_Server/apy_MySql/apy_MySql.cpp",
+  "file": "/home/apy/Documents/99.MainProject_Server/apy_MySql/apy_MySql.cpp"
+},
+{
+  "directory": "/home/apy/Documents/99.MainProject_Server/build",
+  "command": "/usr/bin/c++   -I/usr/include/mysql  -g   -o CMakeFiles/main.dir/Server.cpp.o -c /home/apy/Documents/99.MainProject_Server/Server.cpp",
+  "file": "/home/apy/Documents/99.MainProject_Server/Server.cpp"
+},
+{
+  "directory": "/home/apy/Documents/99.MainProject_Server/build",
+  "command": "/usr/bin/c++   -I/usr/include/mysql  -g   -o CMakeFiles/main.dir/main.cpp.o -c /home/apy/Documents/99.MainProject_Server/main.cpp",
+  "file": "/home/apy/Documents/99.MainProject_Server/main.cpp"
+}
+]

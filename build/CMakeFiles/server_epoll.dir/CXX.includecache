@@ -1,0 +1,32 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/apy/Documents/99.MainProject_Server/server_epoll.cpp
+iostream
+-
+sys/socket.h
+-
+arpa/inet.h
+-
+netinet/in.h
+-
+string.h
+-
+unistd.h
+-
+pthread.h
+-
+map
+-
+thread
+-
+mutex
+-
+sys/epoll.h
+-
+

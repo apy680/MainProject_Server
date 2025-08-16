@@ -1,0 +1,1 @@
+/usr/bin/c++  -g   CMakeFiles/apy_sql_test.dir/apy_MySql/apy_MySql.cpp.o CMakeFiles/apy_sql_test.dir/apy_MySql/apy_sql_test.cpp.o  -o apy_sql_test  /usr/lib/x86_64-linux-gnu/libmysqlcppconn.so 

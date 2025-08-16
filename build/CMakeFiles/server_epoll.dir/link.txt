@@ -1,0 +1,1 @@
+/usr/bin/c++  -g   CMakeFiles/server_epoll.dir/server_epoll.cpp.o  -o server_epoll  -lpthread 
